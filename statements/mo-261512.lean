@@ -10,10 +10,10 @@ import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 
 Source: https://mathoverflow.net/questions/261512
 
-The question asks for equal-volume realization for arbitrary positive definite
-phases with the standard lattice and, in the two-dimensional edit, with a
-prescribed square checkerboard. The answer also leaves the existence problem
-in dimensions at least three open when the lattice may be chosen freely.
+The original question fixes the standard lattice. Its two-dimensional edit
+prescribes a square checkerboard. Serre's answer gives a construction in
+dimension two with a freely chosen lattice and raises the corresponding
+higher-dimensional question.
 -/
 
 namespace OMA.S_mo_261512
@@ -74,13 +74,28 @@ def HasEqualVolumeRealization {d : ℕ} (L : LatticeBasis d) (A B : Tensor d) : 
 def checkerboard : Set (Vec 2) :=
   {z | (Int.floor (2 * z 0) + Int.floor (2 * z 1)) % 2 = 0}
 
+/-- Negative answers to the three universal realization questions.
+
+In dimension one the phases 1 and 4 give the harmonic mean 8/5, while their
+geometric mean is 2.
+
+For the higher-dimensional question take the isotropic phases I and (9/4) I.
+In every dimension d ≥ 3, the Hashin–Shtrikman lower bound for an isotropic
+effective coefficient at equal volume fractions is 1 + 5d/(8d + 5) > 3/2.
+The bound applies to any period lattice. See Milton and Kohn (1988),
+https://doi.org/10.1016/0022-5096(88)90001-4.
+
+On the square checkerboard take B = diag(1, 1/10) and A = 4B. In direction
+q = (1, 0), the smooth periodic trial function
+w(x,y) = cos(2πx) sin(2πy)/(2π) gives energy 51/16 - 12/π² < 2.
+The geometric mean is 2B and gives energy 2 in that direction. -/
 theorem main :
-    (∀ (d : ℕ), 0 < d → ∀ A B : Tensor d, A.PosDef → B.PosDef →
-      HasEqualVolumeRealization (LinearEquiv.refl ℝ (Vec d)) A B) ∧
-    (∀ (d : ℕ), 3 ≤ d → ∀ A B : Tensor d, A.PosDef → B.PosDef →
-      ∃ L : LatticeBasis d, HasEqualVolumeRealization L A B) ∧
-    (∀ A B : Tensor 2, A.PosDef → B.PosDef →
-      HasGeometricMeanAsEffectiveTensor (LinearEquiv.refl ℝ (Vec 2)) checkerboard A B) := by
+    (¬ (∀ (d : ℕ), 0 < d → ∀ A B : Tensor d, A.PosDef → B.PosDef →
+      HasEqualVolumeRealization (LinearEquiv.refl ℝ (Vec d)) A B)) ∧
+    (¬ (∀ (d : ℕ), 3 ≤ d → ∀ A B : Tensor d, A.PosDef → B.PosDef →
+      ∃ L : LatticeBasis d, HasEqualVolumeRealization L A B)) ∧
+    (¬ (∀ A B : Tensor 2, A.PosDef → B.PosDef →
+      HasGeometricMeanAsEffectiveTensor (LinearEquiv.refl ℝ (Vec 2)) checkerboard A B)) := by
   sorry
 
 end OMA.S_mo_261512
