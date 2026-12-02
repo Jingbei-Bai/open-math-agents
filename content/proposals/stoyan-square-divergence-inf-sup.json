@@ -1,0 +1,21 @@
+{
+  "id": "stoyan-square-divergence-inf-sup",
+  "title": "Stoyan's conjecture on the divergence inf-sup constant of a square",
+  "statement": "Let $Q=(0,1)^2$, let $V=H^1_0(Q;\\mathbb R^2)$ be the real Sobolev space of vector fields with zero trace, and let $P=\\{q\\in L^2(Q;\\mathbb R):\\int_Q q\\,dx=0\\}$. For $u=(u_1,u_2)\\in V$ use the full gradient seminorm $\\|\\nabla u\\|_2^2=\\sum_{i,j=1}^2\\int_Q|\\partial_j u_i|^2\\,dx$ and write $\\operatorname{div}u=\\partial_1u_1+\\partial_2u_2$. Define\n$$\\beta(Q)=\\inf_{q\\in P\\setminus\\{0\\}}\\ \\sup_{u\\in V\\setminus\\{0\\}}\\frac{\\left|\\int_Q q\\,\\operatorname{div}u\\,dx\\right|}{\\|q\\|_{L^2(Q)}\\|\\nabla u\\|_2}.$$\nProve or disprove the identity $\\beta(Q)^2=\\frac12-\\frac{1}{\\pi}$.",
+  "why_open": "Costabel, Crouzeix, Dauge and Lafranche attribute this conjecture to G. Stoyan (1999). Their Theorem 3.3 identifies $\\frac12-\\frac{1}{\\pi}$ as the lower endpoint of the essential spectrum of the pressure operator on the square. Equality holds precisely when there is no spectrum below that endpoint. In November 2026, Liu gave the certified lower bound $\\beta(Q)^2\\ge 0.181685$ (Table 6) and listed the exact equality as open (Section 9).",
+  "references": [
+    "https://www.sciencedirect.com/science/article/pii/S0898122199002540",
+    "https://arxiv.org/abs/1402.3659",
+    "https://arxiv.org/abs/2611.31734"
+  ],
+  "fields": [
+    "PDEs",
+    "Functional Analysis",
+    "Operator Theory"
+  ],
+  "authors": [
+    "G. Stoyan"
+  ],
+  "year": 1999,
+  "proposer": "Jingbei-Bai"
+}
