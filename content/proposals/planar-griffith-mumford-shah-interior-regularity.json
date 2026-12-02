@@ -1,0 +1,17 @@
+{
+  "id": "planar-griffith-mumford-shah-interior-regularity",
+  "title": "Interior regularity of planar Griffith minimizers (the vectorial Mumford-Shah conjecture)",
+  "statement": "Let $\\Omega\\subset\\mathbb R^2$ be a bounded Lipschitz domain, let $g\\in L^\\infty(\\Omega;\\mathbb R^2)$, and fix Lamé constants $\\mu>0$ and $\\lambda+\\mu>0$. An admissible pair consists of a relatively closed set $K\\subset\\Omega$ and a displacement $u\\in H^1_{\\rm loc}(\\Omega\\setminus K;\\mathbb R^2)$ with finite energy. For open $V\\subseteq\\Omega$, define\n$$\\mathcal G_g(u,K;V)=\\int_{V\\setminus K}\\bigl(2\\mu |e(u)|^2+\\lambda(\\operatorname{tr}e(u))^2+|u-g|^2\\bigr)\\,dx+\\mathcal H^1(K\\cap V),$$\nwhere $e(u)=(\\nabla u+\\nabla u^{T})/2$, $|\\cdot|$ on matrices is the Frobenius norm, and $\\mathcal H^1$ is length (one-dimensional Hausdorff measure). Finite energy means $\\mathcal G_g(u,K;\\Omega)$ is finite.\n\nCall $(u,K)$ an absolute minimizer if $\\mathcal G_g(u,K;V)\\leq\\mathcal G_g(v,L;V)$ for every open $V\\Subset\\Omega$ and every admissible pair $(v,L)$ agreeing with $(u,K)$ outside a compact subset of $V$ (the crack sets agree there and the displacements agree almost everywhere there). Here $V\\Subset\\Omega$ means that $\\overline V$ is compact and contained in $\\Omega$. Call $K$ reduced if $\\mathcal H^1(K\\cap B_r(x))>0$ for every $x\\in K$ and every ball $B_r(x)\\subset\\Omega$ of positive radius.\n\nProve or disprove the following assertion for every reduced absolute minimizer, with no connectedness assumption on $K$. Every $x\\in K$ has a neighborhood in $\\Omega$ in which $K$ is a single embedded arc passing through $x$, a single embedded arc ending at $x$, or three embedded arcs meeting only at their common endpoint $x$ with pairwise angles of $120^\\circ$. In each case the arcs are regular $C^{1,\\alpha}$ for some $\\alpha>0$, up to $x$ also in the endpoint cases. Moreover, for every open $U\\Subset\\Omega$, only finitely many connected components of $K$ meet $U$.",
+  "why_open": "Theorem 1.1 of OpenAI's September 2026 preprint proves this interior geometry for scalar Mumford-Shah absolute minimizers with bounded fidelity data. Conti, Focardi and Iurlano (Theorem 1.1) prove existence for the corresponding planar elastic model with vector-valued data. For planar Griffith almost-minimizers with a power-law gauge, Friedrich, Labourie and Stinson (Theorem 2.1) give a singular set of Hausdorff dimension strictly below one and explicitly discuss the conjectured isolation of its points. For the Griffith energy without fidelity, Labourie, Lemenant and Nahon (Theorem 6, November 2026) obtain a local description by regular arcs, triple junctions and crack tips under the assumption that the crack is connected. The full pointwise regularity above, including at endpoints, remains open for arbitrary reduced cracks.",
+  "references": [
+    "https://github.com/openai/math/tree/main/preprints/Interior-regularity-of-planar-Mumford-Shah-minimizers-September-24-2026",
+    "https://doi.org/10.1016/j.anihpc.2018.06.003",
+    "https://arxiv.org/abs/2510.08670",
+    "https://arxiv.org/abs/2611.09562"
+  ],
+  "fields": [
+    "Calculus of Variations",
+    "PDEs"
+  ],
+  "proposer": "Jingbei-Bai"
+}
